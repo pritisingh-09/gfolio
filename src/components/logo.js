@@ -34,7 +34,7 @@ const Logo = () => {
 
   return (
     <div className="search-logo">
-      <div className="logo-text"> Enjeck </div>
+      <div className="logo-text"> Priti Singh </div>
     </div>
   );
 };

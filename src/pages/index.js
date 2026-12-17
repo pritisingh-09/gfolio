@@ -85,11 +85,11 @@ function Home() {
       <div className="top-menu">
         <span className="top-menu-item no-show-mobile">
           {" "}
-          <a href="mailto:enjeckc1e0 at gmail dot com"> Email </a>
+          <a href="mailto:pritisingh0904@gmail.com"> Email </a>
         </span>
         <span className="top-menu-item no-show-mobile">
           {" "}
-          <a href="https://github.com/enjeck"> GitHub </a>
+          <a href="https://github.com/pritisingh-09"> GitHub </a>
         </span>
         <BoxMenuDrop />
         <ProfileMenuDrop />
@@ -119,19 +119,15 @@ function Home() {
 
       <footer className="footer">
         <div className="country">
-          Earth
         </div>
         <div className="footer-links">
           <div className="footer-links-section">
             <Link href="/about"> About </Link>
             <Link href="/projects"> Projects </Link>
             <Link href="/blog"> Blog</Link>
-            <a href="mailto:enjeckc1e0 at gmail dot com"> Email </a>
           </div>
           <div className="footer-links-section">
-            <a href="https://github.com/enjeck"> GitHub </a>
-            <a href="https://www.linkedin.com/in/c1e0/"> LinkedIn </a>
-            <a href="mailto:enjeckc1e0 at gmail dot com"> Email </a>
+            <a href="https://www.linkedin.com/in/priti-singh09/"> LinkedIn </a>
             {/* <div className="settings-dropdown">
               <button className="settings-dropbtn"> Settings </button>
               <div className="settings-dropdown-content">

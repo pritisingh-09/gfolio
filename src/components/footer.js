@@ -5,7 +5,6 @@ const Footer = () => {
   return (
     <footer className="footer">
       <div className="country">
-        Earth
       </div>
       <div className="footer-links">
         <div className="footer-links-section">

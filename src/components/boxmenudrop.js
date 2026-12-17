@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faTh } from "@fortawesome/free-solid-svg-icons";
-const logo = "/images/e-logo.png"
+const logo = "/images/p-logo-google.svg"
 const li = "/images/linkedIn-icon.png"
 const gh = "/images/github-icon.png"
 const news = "/images/newspaper.png"
@@ -70,7 +70,7 @@ const BoxMenuDrop = () => {
               src={suitcase}
               alt="Works icon"
             />
-            <p> Works </p>
+            <p> Projects </p>
           </Link >
           <Link  className="drop-link" href="/blog">
             <img
@@ -86,21 +86,21 @@ const BoxMenuDrop = () => {
             />
             <p> Images </p>
           </Link >
-          <a className="drop-link" href="mailto:enjeckc1e0 at gmail dot com">
+          <a className="drop-link" href="mailto:pritisingh0904@gmail.com">
             <img
               src={email}
               alt="Email icon"
             />
             <p> Email </p>
           </a>
-          <a className="drop-link" href="https://github.com/enjeck">
+          <a className="drop-link" href="https://github.com/pritisingh-09">
             <img
               src={gh}
               alt="GitHub icon"
             />
             <p> GitHub </p>
           </a>
-          <a className="drop-link" href="https://www.linkedin.com/in/c1e0/">
+          <a className="drop-link" href="https://www.linkedin.com/in/priti-singh09/">
             <img
               src={li}
               alt="LinkedIn icon"

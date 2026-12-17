@@ -1,3 +1,4 @@
+import Head from 'next/head'
 import '../styles/globals.css'
 import '../styles/search.css'
 import '../components/accordion.css'
@@ -17,7 +18,7 @@ import './notFound.css'
 import './projectsPage.css'
 
 function MyApp({ Component, pageProps }) {
-  return <Component {...pageProps} />
+  return (<><Head><link rel="icon" type="image/svg+xml" href="/favicon.svg" /></Head><Component {...pageProps} /></>)
 }
 
 export default MyApp

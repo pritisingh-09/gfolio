@@ -7,6 +7,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
 import { useRouter } from "next/router";
+import { resolveRoute } from "../helpers/routes";
 import MobileSearch from "./mobileSearch";
 
 const TopSearchBox = () => {
@@ -101,7 +102,7 @@ const TopSearchBox = () => {
   const searchWebsite = () => {
     let path = document.querySelector(".search-input").value;
     if (path) {
-      router.push(path);
+      router.push(resolveRoute(path));
     }
   };
 
@@ -179,7 +180,7 @@ const TopSearchBox = () => {
                         icon={faHistory}
                         style={imgStyle}
                       />
-                      <Link href={`/${option.value}`}>{option.name}</Link>
+                      <Link href={resolveRoute(option.value)}>{option.name}</Link>
                       <span>
                         <button
                           className="remove-btn"

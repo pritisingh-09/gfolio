@@ -8,6 +8,7 @@ import {
 import { faClock } from "@fortawesome/free-regular-svg-icons";
 import Link from "next/link";
 import { useRouter } from "next/router";
+import { resolveRoute } from "../helpers/routes";
 
 const MobileSearch = () => {
   const router = useRouter();
@@ -63,7 +64,7 @@ const MobileSearch = () => {
   const searchWebsite = () => {
     let path = document.querySelector(".mobile-search-input").value;
     if (path) {
-      router.push(path);
+      router.push(resolveRoute(path));
     }
   };
 
@@ -160,7 +161,7 @@ const MobileSearch = () => {
                   <span>
                     <span>
                       <FontAwesomeIcon className="clock-icon" icon={faClock} />
-                      <Link href={`/${option.value}`}>{option.name}</Link>
+                      <Link href={resolveRoute(option.value)}>{option.name}</Link>
                     </span>
                     <FontAwesomeIcon
                       className="delete-icon"

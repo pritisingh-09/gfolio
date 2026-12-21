@@ -8,7 +8,7 @@ import { PersonalInfo, SkillsConfig, SocialLink, SiteMetadata } from '../types';
 export const PERSONAL_INFO: PersonalInfo = {
   name: "Priti Singh",
   title: "AI Product Manager",
-  bio: `I turn messy business problems into clear product workflows, from user journeys and wireframes to working prototypes. My recent work spans ad-tech, fintech and AI agent platforms. I'm an engineer by training (B.E. in AI and Machine Learning), so I can talk to developers in their language and prototype ideas quickly.`,
+  bio: `I'm an AI product manager who turns messy business problems into clear product workflows. Right now I'm a Product Associate at DeltaX, working across hyperlocal commerce, fintech, and enterprise AI products. Before that, I designed ad-tech product workflows and Figma prototypes, analyzed user sessions in Microsoft Clarity to find usability gaps, and built client-facing demos. I'm also building my own AI products, including Design Debt Radar and Campaign Copilot, and the Workloom suite. Because I trained as an engineer (B.E. in AI and Machine Learning, CGPA 9.01), I can work closely with developers, prototype ideas quickly, and make sure what ships solves a real user problem.`,
   location: "Bengaluru, India",
   email: "pritisingh0904@gmail.com",
   website: "https://github.com/pritisingh-09",

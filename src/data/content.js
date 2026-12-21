@@ -75,6 +75,6 @@ export const Content = [
     category: "social",
     link: "https://github.com/pritisingh-09",
     name: "GitHub Portfolio",
-    excerpt: "Explore my projects and code repositories."
+    excerpt: "AI product manager with an engineering background. I work across ad-tech, fintech, and AI products, from user journeys and prototypes to shipped features."
   }
 ];

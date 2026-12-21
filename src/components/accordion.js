@@ -16,31 +16,35 @@ const useStyles = makeStyles((theme) => ({
   }
 }));
 
+const FAQ = [
+  {
+    id: "panel1",
+    question: "What is your professional background?",
+    answer:
+      "I'm a product manager with an engineering background. I'm currently a Product Associate at DeltaX, working across hyperlocal commerce, fintech, and enterprise AI products. Before that, I was a Product Analyst Intern at DeltaX, designing user journeys and Figma prototypes for ad-tech products. I'm a B.E. graduate in AI and Machine Learning."
+  },
+  {
+    id: "panel2",
+    question: "What technologies and tools do you work with?",
+    answer:
+      "I work with SQL, Python, LLMs, and AI agents. For product work, I use Figma, Microsoft Clarity, Power BI, and Google Analytics. I also build functional prototypes in Next.js and React."
+  },
+  {
+    id: "panel3",
+    question: "Where have you worked in the past?",
+    answer:
+      "I've worked at DeltaX as a Product Associate and Product Analyst Intern, at Elfoxis Digital as a Web Developer Intern, and at The Scribe Co as a Technical Documentation Intern."
+  },
+  {
+    id: "panel4",
+    question: "What kind of roles are you looking for?",
+    answer:
+      "I'm looking for AI product manager roles where I can own product discovery, define requirements, and ship AI-powered features. I'm especially interested in ad-tech, fintech, and AI workflow products."
+  }
+];
+
 const AccordionComponent = () => {
   const classes = useStyles();
-
-  const faqs = [
-    {
-      question: "What is your professional background?",
-      answer:
-        "I am a Product Associate at DeltaX, with experience in product analysis, user experience research, product workflows, and technical documentation. I enjoy connecting business needs with thoughtful product solutions."
-    },
-    {
-      question: "What do you currently work on?",
-      answer:
-        "I work on product initiatives involving user journeys, usability analysis, feature improvements, product documentation, and collaboration with design and engineering teams. I also explore AI-powered product experiences through my personal projects."
-    },
-    {
-      question: "What tools and technologies do you use?",
-      answer:
-        "My toolkit includes Figma, Microsoft Clarity, Power BI, SQL, Python, Canva, and modern AI tools. I use them for product research, behavioural analysis, prototyping, data insights, and building product experiences."
-    },
-    {
-      question: "What are your career interests?",
-      answer:
-        "I am interested in AI Product Management, product strategy, user experience, and building technology that solves meaningful problems. I enjoy combining analytical thinking, creativity, and communication to shape better products."
-    }
-  ];
 
   return (
     <div className="accordion-container">
@@ -49,21 +53,19 @@ const AccordionComponent = () => {
           <h2 style={{ fontWeight: "normal", color: "#333" }}>
             People also ask
           </h2>
-
-          {faqs.map((faq, index) => (
-            <Accordion key={index}>
+          {FAQ.map((item) => (
+            <Accordion key={item.id}>
               <AccordionSummary
                 expandIcon={<ExpandMoreIcon />}
-                aria-controls={`panel${index + 1}-content`}
-                id={`panel${index + 1}-header`}
+                aria-controls={`${item.id}-content`}
+                id={`${item.id}-header`}
               >
                 <Typography className={classes.heading}>
-                  {faq.question}
+                  {item.question}
                 </Typography>
               </AccordionSummary>
-
               <AccordionDetails>
-                <Typography>{faq.answer}</Typography>
+                <Typography>{item.answer}</Typography>
               </AccordionDetails>
             </Accordion>
           ))}

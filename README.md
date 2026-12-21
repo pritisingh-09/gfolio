@@ -1,33 +1,17 @@
-## gfolio -- Google Search inspired portfolio website
+# Priti Singh | AI Product Manager Portfolio
 
-This is a personal website simulating Google Search. Built with NextJS.
+A Google Search-style portfolio website built with Next.js. It showcases my product management projects, experience, education, and writing.
 
-See mine online: https://gfolio.enjeck.com/
+Live site:
 
-<kbd>
-<img src="screenshots/gfolio.gif"  />
- </kbd>
+## Sections
 
- ### Usage
+- **About:** my background and skills
+- **Projects:** AI products and product concepts, including Design Debt Radar, Campaign Copilot, and the Workloom suite (SayLess, SkillSwap, SimUser, BriefCheck, AllyRoom)
+- **Experience and Education:** roles at DeltaX, Elfoxis Digital, and The Scribe Co, plus my academic background
+- **Writing:** articles on Medium
+- **Contact:** email, LinkedIn, and GitHub
 
- To run the code locally, follow these steps:
-```
-git clone https://github.com/enjeck/gfolio.git
-cd gfolio
-npm install
-npm run dev
-```
+## Credits
 
-The app will be available at http://localhost:3000
-
-To use this template for your own portfolio, follow the steps in the [QUICKSTART.md](QUICKSTART.md) file.
-
-
-### Architecture
-
-See [ARCHITECTURE.md](ARCHITECTURE.md) for a detailed explanation and drawings of the architecture.
-
-### License
-
-[GPL-3.0](LICENSE) Copyright (c) 2021 Enjeck
-
+This project is based on [gfolio](https://github.com/enjeck/gfolio) by Enjeck, licensed under the GNU General Public License v3.0. The layout and design come from that project. See the `LICENSE` file for details.
